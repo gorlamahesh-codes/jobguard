@@ -62,7 +62,7 @@ Manual commands:
 ## cd JobGuard-Complete-Project\jobguard-frontend
 python -m http.server 5500
 
-## run in terminal or command prompt
+## run in terminal or command prompt(Run Database)
 cd "C:\Users\mahiy\Downloads\mysql-8.4.13.1-winx64\mysql-8.4.13.1-winx64\bin"
 .\mysqld --defaults-file="C:\Users\mahiy\Downloads\mysql-8.4.13.1-winx64\mysql-8.4.13.1-winx64\my.ini" --console
 
