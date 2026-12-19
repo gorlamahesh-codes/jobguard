@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home | JobGuard</title>
+<link rel="icon" href="assets/logos/logo.svg">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg bg-white border-bottom sticky-top"><div class="container">
+<a class="brand navbar-brand" href="index.html"><img src="assets/logos/logo.svg" alt="">JobGuard</a>
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav"><span class="navbar-toggler-icon"></span></button>
+<div class="collapse navbar-collapse" id="nav"><ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+<li class="nav-item"><a class="nav-link" href="pages/public/how-it-works.html">How it works</a></li><li class="nav-item"><a class="nav-link" href="pages/public/features.html">Features</a></li>
+<li class="nav-item"><a class="nav-link" href="pages/public/about.html">About</a></li><li class="nav-item"><a class="nav-link" href="pages/public/contact.html">Contact</a></li>
+<li class="nav-item"><a class="nav-link" href="pages/auth/login.html">Log in</a></li><li class="nav-item"><a class="btn btn-primary ms-lg-2" href="pages/auth/register.html">Get started</a></li></ul></div></div></nav>
+<header class="hero"><div class="container"><div class="row align-items-center g-4"><div class="col-lg-7">
+<h1 class="display-5">Check a job before you trust it.</h1>
+<p class="lead text-white-50">JobGuard analyses job adverts for scam warning signs and explains every result. Find verified jobs from recruiters approved by an administrator.</p>
+<div class="d-flex flex-wrap gap-2"><a href="pages/auth/register.html" class="btn btn-light btn-lg">Verify a job</a><a href="#jobs" class="btn btn-outline-light btn-lg">Search jobs</a></div></div>
+<div class="col-lg-5"><div class="card text-dark"><div class="card-body"><h6><i class="bi bi-shield-check text-primary"></i> Sample report</h6><div class="d-flex align-items-center gap-3"><div class="score-circle bg-risk-HIGH" style="width:90px;height:90px"><b style="font-size:1.6rem">80</b></div><div class="small">Recruiter not verified<br>Company not confirmed<br>Fee requested</div></div><div class="small text-muted mt-2">Warning signs, not proof of fraud.</div></div></div></div></div></div></header>
+<section class="py-5 bg-white"><div class="container"><div class="row text-center g-3" id="stats">
+<div class="col-6 col-md-3"><div class="stat-num" data-k="verificationsRun">-</div><div class="text-muted">Verifications run</div></div><div class="col-6 col-md-3"><div class="stat-num" data-k="verifiedRecruiters">-</div><div class="text-muted">Verified recruiters</div></div>
+<div class="col-6 col-md-3"><div class="stat-num" data-k="activeJobs">-</div><div class="text-muted">Active jobs</div></div><div class="col-6 col-md-3"><div class="stat-num" data-k="suspiciousReports">-</div><div class="text-muted">Suspicious reports</div></div></div></div></section>
+<section class="py-5"><div class="container"><h2 class="text-center mb-4">How it works</h2><div class="row g-4 text-center">
+<div class="col-md-4"><div class="feature-icon mx-auto mb-3"><i class="bi bi-clipboard-plus"></i></div><h5>1. Submit the advert</h5><p class="text-muted">Enter the company, role, recruiter email and description.</p></div>
+<div class="col-md-4"><div class="feature-icon mx-auto mb-3"><i class="bi bi-cpu"></i></div><h5>2. Get a risk report</h5><p class="text-muted">See score, level and the reason behind every warning.</p></div>
+<div class="col-md-4"><div class="feature-icon mx-auto mb-3"><i class="bi bi-check2-circle"></i></div><h5>3. Decide safely</h5><p class="text-muted">Follow the recommendations and verify independently.</p></div></div></div></section>
+<section class="py-5 bg-white" id="jobs"><div class="container"><h2 class="mb-3">Search verified jobs</h2><div class="row g-2 mb-3"><div class="col-md-5"><input id="q" class="form-control" placeholder="Job title, skill or company"></div><div class="col-md-4"><input id="loc" class="form-control" placeholder="Location"></div><div class="col-md-3"><button id="go" class="btn btn-primary w-100">Search</button></div></div><div id="results"></div></div></section>
+<section class="py-5"><div class="container"><h2 class="text-center mb-4">Key features</h2><div class="row g-3">
+<div class="col-md-4"><div class="card h-100 card-body"><h6>Explainable scoring</h6><p class="small text-muted mb-0">Every point in the score is tied to a visible reason.</p></div></div><div class="col-md-4"><div class="card h-100 card-body"><h6>Verified recruiters</h6><p class="small text-muted mb-0">Companies are reviewed by an administrator first.</p></div></div><div class="col-md-4"><div class="card h-100 card-body"><h6>History and reports</h6><p class="small text-muted mb-0">Re-check adverts and report suspicious ones.</p></div></div></div></div></section>
+<section class="py-5 bg-white"><div class="container"><h2 class="mb-3">Stay safe: quick tips</h2><div class="row g-3"><div class="col-md-6"><ul class="mb-0"><li>Never pay for a job, interview, training or offer letter.</li><li>Be wary of WhatsApp or Telegram-only recruiters.</li><li>Check the email domain matches the company website.</li></ul></div>
+<div class="col-md-6"><ul class="mb-0"><li>Find the same job on the official careers page.</li><li>Do not share Aadhaar, bank or OTP details early.</li><li>Report fraud at cybercrime.gov.in or call 1930 (India).</li></ul></div></div></div></section>
+<footer class="footer"><div class="container"><div class="row g-3"><div class="col-md-6"><div class="brand text-white mb-2"><img src="assets/logos/logo.svg" alt="">JobGuard</div><p class="small mb-0">Intelligent job verification and fraud detection. JobGuard gives risk indicators, not guarantees.</p></div>
+<div class="col-md-6 text-md-end small"><a href="pages/public/about.html">About</a> &middot; <a href="pages/public/privacy.html">Privacy</a> &middot; <a href="pages/public/terms.html">Terms</a> &middot; <a href="pages/public/contact.html">Contact</a><div class="mt-2">&copy; 2026 JobGuard. Report cyber fraud in India: cybercrime.gov.in or 1930.</div></div></div></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/config.js"></script><script src="js/api.js"></script><script src="js/home.js"></script>
+</body></html>

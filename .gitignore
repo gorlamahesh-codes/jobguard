@@ -1,0 +1,11 @@
+jobguard-backend/config/application.properties
+jobguard-backend/target/
+jobguard-backend/uploads/
+*.log
+.idea/
+.vscode/
+.classpath
+.project
+.settings/
+.env
+*.class

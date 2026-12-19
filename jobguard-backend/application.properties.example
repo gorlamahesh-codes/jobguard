@@ -1,0 +1,19 @@
+# ---------------------------------------------------------------
+# JobGuard local configuration.
+# 1. Copy this file to:  jobguard-backend/config/application.properties
+#    (scripts\setup.bat does this for you and generates the JWT secret)
+# 2. Fill in YOUR local values. That file is git-ignored; never commit it.
+# ---------------------------------------------------------------
+# spring.datasource.url=jdbc:mysql://localhost:3306/jobguard_db?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+spring.datasource.username=root
+spring.datasource.password=root
+
+# Random string, at least 32 characters (setup.bat generates one)
+jobguard.jwt.secret=JobGuardLocalDevSecret-2026-Use-Random-32Chars!
+
+# First admin account, created at startup if it does not exist yet.
+jobguard.admin.email=admin@jobguard.local
+jobguard.admin.password=Admin@12345
+jobguard.admin.name=JobGuard Admin
+
+spring.datasource.url=jdbc:mysql://localhost:3306/jobguard_db?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
