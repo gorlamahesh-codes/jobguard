@@ -59,12 +59,16 @@ JobGuard-Complete-Project/
 
 Manual commands:
 ```powershell
-cd JobGuard-Complete-Project\jobguard-backend
+## cd JobGuard-Complete-Project\jobguard-frontend
+python -m http.server 5500
+
+## run in terminal or command prompt
+cd "C:\Users\mahiy\Downloads\mysql-8.4.13.1-winx64\mysql-8.4.13.1-winx64\bin"
+.\mysqld --defaults-file="C:\Users\mahiy\Downloads\mysql-8.4.13.1-winx64\mysql-8.4.13.1-winx64\my.ini" --console
+
+## cd JobGuard-Complete-Project\jobguard-backend
 .\mvnw.cmd clean install
 .\mvnw.cmd spring-boot:run
-
-cd JobGuard-Complete-Project\jobguard-frontend
-python -m http.server 5500
 ```
 Do not open the HTML files with `file://`; use the local server so API calls and CORS work.
 
